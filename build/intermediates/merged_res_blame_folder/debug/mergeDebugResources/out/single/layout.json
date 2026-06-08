@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.myapplication.app-mergeDebugResources-39:/layout/activity_main.xml",
+        "source": "com.example.myapplication.app-main-42:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ultra/.gradle/daemon/9.4.1/com.example.myapplication.app-mergeDebugResources-39:/layout/activity_main.xml",
+        "source": "/home/ultra/.gradle/daemon/9.4.1/com.example.myapplication.app-main-42:/layout/activity_main.xml"
+    }
+]

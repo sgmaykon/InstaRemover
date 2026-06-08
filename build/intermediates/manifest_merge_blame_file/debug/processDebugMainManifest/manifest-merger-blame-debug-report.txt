@@ -1,0 +1,195 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.myapplication"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+11-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:5:5-77
+11-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:5:22-74
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+12-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:6:5-87
+12-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:6:22-84
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:7:5-77
+13-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:7:22-74
+14    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+14-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:8:5-82
+14-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:8:22-79
+15
+16    <queries>
+16-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:10:5-12:15
+17        <package android:name="com.instagram.android" />
+17-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:11:9-57
+17-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:11:18-54
+18    </queries>
+19
+20    <permission
+20-->[androidx.core:core:1.19.0] /home/ultra/.gradle/caches/9.4.1/transforms/3d0bd35afcc4ff69e643129761abe9fd/transformed/core-1.19.0/AndroidManifest.xml:22:5-24:47
+21        android:name="com.example.myapplication.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.19.0] /home/ultra/.gradle/caches/9.4.1/transforms/3d0bd35afcc4ff69e643129761abe9fd/transformed/core-1.19.0/AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.19.0] /home/ultra/.gradle/caches/9.4.1/transforms/3d0bd35afcc4ff69e643129761abe9fd/transformed/core-1.19.0/AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.example.myapplication.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.19.0] /home/ultra/.gradle/caches/9.4.1/transforms/3d0bd35afcc4ff69e643129761abe9fd/transformed/core-1.19.0/AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.19.0] /home/ultra/.gradle/caches/9.4.1/transforms/3d0bd35afcc4ff69e643129761abe9fd/transformed/core-1.19.0/AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:14:5-56:19
+27        android:allowBackup="true"
+27-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:15:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.19.0] /home/ultra/.gradle/caches/9.4.1/transforms/3d0bd35afcc4ff69e643129761abe9fd/transformed/core-1.19.0/AndroidManifest.xml:28:18-86
+29        android:dataExtractionRules="@xml/data_extraction_rules"
+29-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:16:9-65
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+31-->INJECTED
+32        android:fullBackupContent="@xml/backup_rules"
+32-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:17:9-54
+33        android:icon="@mipmap/ic_launcher"
+33-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:18:9-43
+34        android:label="@string/app_name"
+34-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:19:9-41
+35        android:roundIcon="@mipmap/ic_launcher_round"
+35-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:20:9-54
+36        android:supportsRtl="true"
+36-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:21:9-35
+37        android:theme="@style/Theme.MyApplication" >
+37-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:22:9-51
+38        <activity
+38-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:24:9-31:20
+39            android:name="com.example.myapplication.MainActivity"
+39-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:25:13-41
+40            android:exported="true" >
+40-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:26:13-36
+41            <intent-filter>
+41-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:27:13-30:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:28:17-69
+42-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:28:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:29:17-77
+44-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:29:27-74
+45            </intent-filter>
+46        </activity>
+47
+48        <service
+48-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:33:9-37:56
+49            android:name="com.example.myapplication.ForegroundService"
+49-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:34:13-46
+50            android:enabled="true"
+50-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:35:13-35
+51            android:exported="false"
+51-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:36:13-37
+52            android:foregroundServiceType="dataSync" />
+52-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:37:13-53
+53        <service
+53-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:39:9-50:19
+54            android:name="com.example.myapplication.AutoClickService"
+54-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:40:13-45
+55            android:exported="true"
+55-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:42:13-36
+56            android:label="@string/enable_auto_click"
+56-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:43:13-54
+57            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+57-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:41:13-79
+58            <intent-filter>
+58-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:44:13-46:29
+59                <action android:name="android.accessibilityservice.AccessibilityService" />
+59-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:45:17-92
+59-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:45:25-89
+60            </intent-filter>
+61
+62            <meta-data
+62-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:47:13-49:72
+63                android:name="android.accessibilityservice"
+63-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:48:17-60
+64                android:resource="@xml/accessibility_service_config" />
+64-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:49:17-69
+65        </service>
+66
+67        <receiver
+67-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:52:9-54:40
+68            android:name="com.example.myapplication.UninstallReceiver"
+68-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:53:13-46
+69            android:exported="false" />
+69-->/home/ultra/Documents/app/src/main/AndroidManifest.xml:54:13-37
+70
+71        <provider
+71-->[androidx.emoji2:emoji2:1.3.0] /home/ultra/.gradle/caches/9.4.1/transforms/a0fd478c3c6dae769c3266ad15ef524f/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+72            android:name="androidx.startup.InitializationProvider"
+72-->[androidx.emoji2:emoji2:1.3.0] /home/ultra/.gradle/caches/9.4.1/transforms/a0fd478c3c6dae769c3266ad15ef524f/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+73            android:authorities="com.example.myapplication.androidx-startup"
+73-->[androidx.emoji2:emoji2:1.3.0] /home/ultra/.gradle/caches/9.4.1/transforms/a0fd478c3c6dae769c3266ad15ef524f/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+74            android:exported="false" >
+74-->[androidx.emoji2:emoji2:1.3.0] /home/ultra/.gradle/caches/9.4.1/transforms/a0fd478c3c6dae769c3266ad15ef524f/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+75            <meta-data
+75-->[androidx.emoji2:emoji2:1.3.0] /home/ultra/.gradle/caches/9.4.1/transforms/a0fd478c3c6dae769c3266ad15ef524f/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+76                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+76-->[androidx.emoji2:emoji2:1.3.0] /home/ultra/.gradle/caches/9.4.1/transforms/a0fd478c3c6dae769c3266ad15ef524f/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+77                android:value="androidx.startup" />
+77-->[androidx.emoji2:emoji2:1.3.0] /home/ultra/.gradle/caches/9.4.1/transforms/a0fd478c3c6dae769c3266ad15ef524f/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+78            <meta-data
+78-->[androidx.lifecycle:lifecycle-process:2.6.2] /home/ultra/.gradle/caches/9.4.1/transforms/914246adb402593240df9df76fd2a2a9/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+79                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+79-->[androidx.lifecycle:lifecycle-process:2.6.2] /home/ultra/.gradle/caches/9.4.1/transforms/914246adb402593240df9df76fd2a2a9/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+80                android:value="androidx.startup" />
+80-->[androidx.lifecycle:lifecycle-process:2.6.2] /home/ultra/.gradle/caches/9.4.1/transforms/914246adb402593240df9df76fd2a2a9/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+81            <meta-data
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+82                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+82-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+83                android:value="androidx.startup" />
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+84        </provider>
+85
+86        <receiver
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+87            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+88            android:directBootAware="false"
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+89            android:enabled="true"
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+90            android:exported="true"
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+91            android:permission="android.permission.DUMP" >
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+92            <intent-filter>
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+93                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+94            </intent-filter>
+95            <intent-filter>
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+96                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+97            </intent-filter>
+98            <intent-filter>
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+99                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+100            </intent-filter>
+101            <intent-filter>
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+102                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+102-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+102-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/ultra/.gradle/caches/9.4.1/transforms/84fc98be244acbc8158986b260759561/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+103            </intent-filter>
+104        </receiver>
+105    </application>
+106
+107</manifest>

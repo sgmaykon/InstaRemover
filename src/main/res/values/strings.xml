@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">InstaRemover</string>
+    <string name="status_stopped">Service Status: Stopped</string>
+    <string name="status_running">Service Status: Running</string>
+    <string name="target_time_format">Target Time: %1$02d:%2$02d</string>
+    <string name="enable_auto_click">Enable Auto-Click (Accessibility)</string>
+    <string name="start_service">Start Service</string>
+    <string name="stop_service">Stop Service</string>
+    <string name="open_accessibility_settings">Open Accessibility Settings</string>
+    <string name="select_time">Select Trigger Time</string>
+    <string name="auto_restart_service">Auto-Restart Daily</string>
+    <string name="notification_cancelled">Uninstall cancelled</string>
+    <string name="notification_title">App is running</string>
+    <string name="notification_content">Monitoring time for action...</string>
+    <string name="notification_done">The deed is done</string>
+    <string name="notification_failed">Uninstall failed or cancelled</string>
+</resources>
